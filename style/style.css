@@ -167,6 +167,7 @@
   border-top-right-radius: 0;
   border-top-left-radius: 0;
   position: relative;
+
 }
 .box-normal {
   padding: 1%;
@@ -312,6 +313,31 @@
   flex: 6 1 0px;
 }
 
+
+@media only screen and (max-width: 1024px) {
+
+  #flex1 {
+    flex: 4 1 0px;
+  }
+
+  #flex2 {
+    flex: 2 1 0px;
+    display: inherit;
+  }
+}
+
+@media only screen and (max-width: 640px) {
+
+  #flex1 {
+    flex: 3 1 0px;
+  }
+
+  #flex2 {
+    flex: 3 1 0px;
+    display: none;
+  }
+}
+
 /* -------------------------------------------- */
 
 
@@ -341,6 +367,14 @@
 .img-thumb-one {
   height: auto;
   width: 400px;
+}
+
+.max-width {
+  width: 100% !important;
+}
+
+.max-height {
+  height: 100% !important;
 }
 /* -------------------------------------------- */
 
@@ -406,6 +440,9 @@
 .back-purple {
   background-color: #7F3CDC !important;
 }
+.back-lightpurple {
+  background-color: #f7b4dc !important;
+}
 .text-light {
   color: rgba(247,247,247,1) !important;
 }
@@ -460,8 +497,8 @@
   border-radius: 0.25rem;
 }
 
-.border-radius-extcqwe {
-  border-radius: 10%;
+.border-radius-extreme {
+  border-radius: 1.8rem;
 }
 
 .border-notop-radius {
@@ -473,6 +510,7 @@
 
 /* a tag variables and buttons etc WORK IN PROGRESS*/
 /* -------------------------------------------- */
+
 
 .textButton {
   cursor: pointer;
@@ -881,8 +919,8 @@
   display: inline-block;
 }
 .wide-lr-padding {
-  padding-left: 4cqw;
-  padding-right: 4cqw;
+  padding-left: 4cqw !important;
+  padding-right: 4cqw !important;
 }
 
 /* -------------------------------------------- */
@@ -1291,7 +1329,7 @@
 }
 
 p {
-  font-size: 2cqw;
+  font-size: clamp(1.5rem, min(2cqw, 2vh), 2rem);
 }
 
 h1 {

@@ -101,7 +101,7 @@ if(isset($_POST['commentSubmit'])){
             <label for="comment">Comment</label>
             <input required pattern=".*\S+.*" type="text" class="form-control" id="comment" name="commentData" placeholder="What do YOU think about this topic?">
         </div>
-        <button type="submit" class="button-normal-purple text-white font-s" name="commentSubmit">Submit</button>
+        <button type="submit" class="button-normal-purple text-light font-xs font-semibold wide-lr-padding" name="commentSubmit" id="rounded">Submit</button>
       </form>
       <h3>Comments:</h3>
     </div>
