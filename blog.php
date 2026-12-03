@@ -23,7 +23,7 @@ final class CommentSection {
 
     function uploadComment() {
         $this->removeDuplicates();
-        file_put_contents("comments.json",json_encode($this->commentsection));
+        file_put_contents("data/comments.json",json_encode($this->commentsection));
     }
 
     function copyToLog($uData,$cData,$senderIP,$time) {
