@@ -27,6 +27,28 @@
 /* -------------------------------------------- */
 
 
+/* FORMS AND DATA */
+/* -------------------------------------------- */
+
+.inputBox {
+  padding:2cqw 3cqw;
+  line-height:300%;
+  width: auto;
+  color: black;
+}
+
+#username {
+  width: 10rem !important;
+}
+
+#comment::placeholder {
+  text-align: left;
+}
+#username::placeholder {
+  text-align: left;
+}
+/* -------------------------------------------- */
+
 
 /* MARGINS AND PADDING */
 /* -------------------------------------------- */
@@ -212,7 +234,7 @@
   overflow:auto;
 }
 .item-form {
-  border: 0.5cqw solid rgba(20,20,20,1);
+  border: 0.5px solid rgba(20,20,20,1);
   border-radius: 0.3cqw;
   margin: 0.5cqw;
   padding: 0.4cqw;
@@ -239,26 +261,26 @@
 /* -------------------------------------------- */
 .flex-grid-row {
   display: flex;
-  flex-direction: row wrap;
+  flex-direction: row;
   justify-content: space-evenly;
   align-items: stretch;
   list-style-type: none;
 }
 .flex-grid-row-reverse {
   display: flex;
-  flex-direction: row-reverse wrap;
+  flex-direction: row-reverse;
   justify-content: space-evenly;
   align-items: stretch;
 }
 .flex-grid-column {
   display: flex;
-  flex-direction: column wrap;
+  flex-direction: column;
   justify-content: space-evenly;
   align-items: stretch;
 }
 .flex-grid-column-reverse {
   display: flex;
-  flex-direction: column-reverse wrap;
+  flex-direction: column-reverse;
   justify-content: space-evenly;
   align-items: stretch;
 }
@@ -314,7 +336,7 @@
 }
 
 
-@media only screen and (max-width: 1024px) {
+@media only screen and (max-width: 1500px) {
 
   #flex1 {
     flex: 4 1 0px;
@@ -326,7 +348,7 @@
   }
 }
 
-@media only screen and (max-width: 640px) {
+@media only screen and (max-width: 600px) {
 
   #flex1 {
     flex: 3 1 0px;
@@ -344,6 +366,19 @@
 
 /* PICTURE SETTINGS */
 /* -------------------------------------------- */
+
+@media only screen and (min-width: 1800px) {
+  #img-cutoff {
+    height: 80%;
+  }
+  #flex1 {
+    padding-bottom: 0;
+  }
+
+  #flex2 {
+    padding-bottom: 0;
+  }
+}
 
 .img-fluidic {
   max-width: 100%;

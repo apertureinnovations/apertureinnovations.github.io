@@ -23,7 +23,7 @@ final class CommentSection {
 
     function uploadComment() {
         $this->removeDuplicates();
-        file_put_contents("data/comments.json",json_encode($this->commentsection));
+        file_put_contents("data/comments.json",json_encode($this->commentsection), LOCK_EX);
     }
 
     function copyToLog($uData,$cData,$senderIP,$time) {
@@ -84,6 +84,7 @@ if(isset($_POST['commentSubmit'])){
       <a class="navNavItem navActive" href="blog.php">Blog</a>
       <a class="navHide navHamBurger"><i class="fa fa-bars"></i></a>
     </div>
+
     <div class="box-normal-flattop back-transparent">
       <h1>Blog!</h1>
       <h2>Header:</h2>
@@ -94,16 +95,19 @@ if(isset($_POST['commentSubmit'])){
       <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil esse facilis labore ipsum quae aliquam ea fuga! Accusamus ipsa vel incidunt, ratione voluptatem minima, pariatur numquam necessitatibus culpa veniam eius!</p>
     
       <h3>Have an Opinion about this article? Talk about it below!</h3>
+        <hr class="back-dark">
       <form action="" method="post">
         <div class="form-group">
-            <label for="username">Username</label>
-            <input required pattern=".*\S+.*" type="text" class="form-control" id="username" name="name" placeholder="Enter Name">
-            <label for="comment">Comment</label>
-            <input required pattern=".*\S+.*" type="text" class="form-control" id="comment" name="commentData" placeholder="What do YOU think about this topic?">
+            <label class="margin-one margin-zero-l" for="username">Username:</label>
+            <input required pattern=".*\S+.*" type="text" size="15" maxlength="12" class="form-control" id="username" name="name" placeholder="Enter Name">
+            <label class="margin-one margin-zero-l" for="comment">Comment:</label>
+            <textarea maxlength="300" rows="5" cols="30" id="comment" name="commentData" class="form-control" placeholder="What do YOU think about this topic?"></textarea>
         </div>
-        <button type="submit" class="button-normal-purple text-light font-xs font-semibold wide-lr-padding" name="commentSubmit" id="rounded">Submit</button>
+        <button type="submit" class="button-normal-purple text-light font-xs font-semibold" name="commentSubmit" id="rounded">Submit</button>
       </form>
-      <h3>Comments:</h3>
+
+        <hr class="back-dark">
+        <h3>Comments:</h3>
     </div>
 
     <!-- COMMENT SECTION -->
