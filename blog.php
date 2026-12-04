@@ -78,15 +78,21 @@ if(isset($_POST['commentSubmit'])){
         <a class="navNavItem" href="index.html">Home</a>
       </div>
       <div class="navNavGroup checkDisplay">
-        <a class="navNavItem" href="contact.html">Contact</a>
-        <a class="navNavItem " href="extras.html">Projects</a>
+          <a class="navNavItem" href="contact.html">Contact</a>
+          <a class="navNavItem " href="about.html">About</a>
+          <a class="navNavItem " href="extras.html">Projects</a>
       </div>
       <a class="navNavItem navActive" href="blog.php">Blog</a>
       <a class="navHide navHamBurger"><i class="fa fa-bars"></i></a>
     </div>
 
-    <div class="box-normal-flattop back-transparent">
-      <h1>Blog!</h1>
+    <div class="box-normal-flattop back-lightblue text-black margin-zero">
+        <div style="height: fit-content !important;" class="flex-size-five padding-five padding-zero-t" id="flex1">
+            <h1 class="text-auto font-l align-center"><br>Blog</h1>
+        </div>
+    </div>
+
+    <div class="box-normal-flattop margin-five back-transparent">
       <h2>Header:</h2>
       <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil esse facilis labore ipsum quae aliquam ea fuga! Accusamus ipsa vel incidunt, ratione voluptatem minima, pariatur numquam necessitatibus culpa veniam eius!</p>
       <h2>Header:</h2>
@@ -136,9 +142,11 @@ if(isset($_POST['commentSubmit'])){
         <p class="">© Lily Palmer 2026</p>
       </div>
       <div id="sources" class="align-left sources">
-        <a class="textButton" href="https://api.jquery.com/">jQuery</a>
-        <p></p>
-        <a class="textButton padding-five-b" href="https://getbootstrap.com/">Bootstrap</a>
+          <a class="textButton" href="https://doi.org/10.1002/jaal.70028">Navigating Digital Realities: Understanding Young People's Engagement With Social Media for News, Political Information, and Identity Formation</a>
+          <p></p>
+          <a class="textButton" href="https://api.jquery.com/">jQuery</a>
+          <p></p>
+          <a class="textButton padding-five-b" href="https://getbootstrap.com/">Bootstrap</a>
       </div>
     </div>
     <script src="https://code.jquery.com/jquery-3.1.1.min.js" integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous"></script>
