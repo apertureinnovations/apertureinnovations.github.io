@@ -366,6 +366,52 @@
 
 /* PICTURE SETTINGS */
 /* -------------------------------------------- */
+.embedVideo {
+  position: relative;
+  width:100%;
+  height: 100%;
+  margin: auto;
+  justify-self: center;
+}
+
+@media only screen and (min-width: 1800px) {
+
+  .embedVideo {
+    height: 40rem !important;
+    width: 1500px;
+  }
+}
+
+@media only screen and (min-width: 1201px) {
+
+  .embedVideo {
+    height: 40rem !important;
+    width: 1000px;
+  }
+}
+@media only screen and (max-width: 1200px) {
+
+  .embedVideo {
+    height: 30rem;
+    width: 900px;
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+
+  .embedVideo {
+    height: 27rem;
+    width: 800px;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+
+  .embedVideo {
+    height: 25rem;
+    width: 100%;
+  }
+}
 
 @media only screen and (min-width: 1800px) {
   #img-cutoff {
@@ -1030,6 +1076,10 @@
 
 .font-plusxl {
   font-size: clamp(6rem, min(40cqw, 40vh), 30rem);
+}
+
+.inline {
+  white-space:nowrap;
 }
 /* -------------------------------------------- */
 
