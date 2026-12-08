@@ -159,9 +159,10 @@ if(isset($_POST['commentSubmit'])){
       comments.reverse().forEach(comment => {
         if (comment.comment != undefined && comment.username != undefined) {
         document.getElementById("commentsBox").innerHTML += `
+            <div class="box-normal sideBorder margin-one">
               <p>${comment.comment}<br><br><span class="font-semibold">${comment.username}</span></p>
             </div>
-            <div class="box-normal sideBorder margin-one">
+
             `;
           }
         });
