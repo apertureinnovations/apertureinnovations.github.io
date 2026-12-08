@@ -129,7 +129,6 @@ if(isset($_POST['commentSubmit'])){
         <div class="box- align-center">
             <iframe class="embedVideo" src="https://www.youtube.com/embed/Czg_9C7gw0o?si=Y9_pDu2fk2LPV0RY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
-        <p>This video helps to cover some of those issues, but there are still too many unknowns - it is clear that social media has both positive and negative impacts, and there is no clear solution.</p>
         <hr class="back-dark">
         <h2>Concluding thoughts, a brighter future, or disaster on the horizon?</h2>
         <p>Ultimately, social media usage and harm remains divided. Social media facilitates fast access to information, social access to friends and family and a form of entertainment. There are large concerns around the algorithms in social media, especially with the concept of users being pushed into certain "bubbles" or "echo chambers", which increases confirmation bias (Pariser 2011).</p>
