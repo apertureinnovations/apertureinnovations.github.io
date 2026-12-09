@@ -121,10 +121,10 @@ if(isset($_POST['commentSubmit'])){
         <div class="back-dark margin-five text-light font-bold border-radius" style="padding: 3%">
             <p>"I think it's [social media] definitely … motivating me to speak out against certain issues, but at the same time, I feel like some of the bigger, more global issues, things can get really heated sometimes. And so, I think for me, I just choose to sort of stay away from that."</p>
         </div>
-        <p>From the data, it seems that there is still a variety of opinions when it comes to social media, with many youths struggling to navigate through it on a daily basis. This social illiteracy caused by social media is causing unneeded stress of course, but also has had benefits, such as participants noting that they were exposed to many different political and social movements, which helped the youths to refine and challenge their own views.</p>
+        <p>From the data, it seems that there is still a variety of opinions when it comes to social media, with many youths struggling to navigate through it on a daily basis. This social illiteracy caused by social media is causing unneeded stress of course, but also has had benefits, such as participants noting that being exposed to so many different cultures and political opinions helped them to refine and challenge their own views.</p>
         <hr class="back-dark">
         <h2 class="font-bold">What is still unknown?</h2>
-        <p>There is so much that is still unknown with regard to social media usage, and the only way to know with greater accuracy is to further examine the relationship between the younger generation and social media. The long-term effects social media will have on the generation are unknown, and concerns have been raised about the issues on mental health, attention, social and sleep habits.</p>
+        <p>There is so much that is still unknown with regard to social media usage, and the only way to know with greater accuracy is to further examine the relationship between the younger generation and social media. The long-term effects social media will have on the generation are unknown, and concerns have been raised about the issues on mental health, attention, social and sleep habits. Focusing on dealing with these issues may prove to lead to more beneficial effects later down the line (Abderrahman.K, Abdullah.A, Ahmed.K, Abdallah.R, 2023).</p>
         <hr class="back-dark">
         <div class="box- align-center">
             <iframe class="embedVideo" src="https://www.youtube.com/embed/Czg_9C7gw0o?si=Y9_pDu2fk2LPV0RY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -154,6 +154,10 @@ if(isset($_POST['commentSubmit'])){
         <div class="box-normal sideBorder margin-one">
             <p class="font-xs margin-zero-b">Cass.S, (2026, March), "Social media, wasting time, and product traps", World Happiness Report,</p>
             <a class="font-xs" href="https://doi.org/10.18724/whr-4fk1-g247">https://doi.org/10.18724/whr-4fk1-g247</a>
+        </div>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Abderrahman.K, Abdullah.A, Ahmed.K, Abdallah.R, (2023, August), "The Impact of Social Media on the Mental Health of Adolescents and Young Adults: A Systematic Review", National Library of Medicine,</p>
+            <a class="font-xs" href="https://doi.org/10.7759/cureus.42990">https://doi.org/10.7759/cureus.42990</a>
         </div>
         <div class="box-normal sideBorder margin-one">
             <p class="font-xs margin-zero-b">Eli.P, (2012, April), "The Filter Bubble", Penguin Books,</p>
