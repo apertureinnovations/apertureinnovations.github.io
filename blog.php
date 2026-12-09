@@ -98,41 +98,67 @@ if(isset($_POST['commentSubmit'])){
         <img src="data/blogcover.png" class="border-radius-extreme" style="height: auto; max-width: 60%; margin: auto; display: block; overflow:">
         <p class="margin-one-t"><i>Social Media is a chain, that which binds the younger generation into endless scrolling loops. None of this is unknown, so can we really expect them to think critically?</i></p>
         <hr class="back-dark">
-        <h2>The Story so far:</h2>
-        <p>In recent years, social media has become a central area for the younger generation to engage in a large variety of information, which has had significant impacts on their beliefs, sexualities, identities and behaviours. This article aims to use interview data to find the truth of the impacts this has on our children, and their generation. By analyzing interview data provided by Rachel Besharat Mann on the younger generation's engagement with social media, interesting connections can be made on how the two interact.</p>
-        <p>Whilst social media platforms are advertised as primarily social spaces, over half of young adults reported that social media was their primary source of news (Walker and Matsa, 2021). The reasons for this are evident - primary news sources such as the BBC are no longer as trusted by the general population (Paul Glynn, 2026), with trust falling to 37% in the news as of 2025, and with more than half stating that they get their news from third-party sources like social media or video networks. Despite this, confidence in social media is reported to only be at around 22%. This begs the question - if people don't trust social media, why are they turning to it for their news sources?</p>
+        <h2 class="font-bold">The Story so far:</h2>
+        <p>In recent years, social media has become a central area for the younger generation to engage in a large variety of information, which has had significant impacts on their beliefs, sexualities, identities and behaviours. This article aims to use interview data to find the truth of the impacts this has on our children, and their generation. By analyzing interview data provided by Rachel M on the younger generation's engagement with social media, interesting connections can be made on how the two interact.</p>
+        <p>Whilst social media platforms are advertised as primarily social spaces, over half of young adults reported that social media was their primary source of news (Mason.W and Katerina.M, 2021). The reasons for this are evident - primary news sources such as the BBC are no longer as trusted by the general population (Paul.G, 2026), with trust falling to 37% in the news as of 2025, and with more than half stating that they get their news from third-party sources like social media or video networks. Despite this, confidence in social media is reported to only be at around 22%. This begs the question - if people don't trust social media, why are they turning to it for their news sources?</p>
         <hr class="back-dark">
         <div class="box- align-center">
             <iframe class="embedVideo" src="https://www.youtube.com/embed/Vzbz--aPQLE?si=SKmcC8z3_ite5QUq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
         <hr class="back-dark">
-        <h2 class="margin-one-t">The study:</h2>
-        <p>Considering how young users consistently struggle to find credible information whilst relying on social media as their primary source of truth, questions have arisen on media literacy and how the younger generation critically evaluates the information provided. Hence, the study conducted sought to understand what role social media plays in the youths day-to-day lives.</p>
-        <p>The study drew upon a dataset of younger children through to adults (14 - 20 years), talking with each, conducting think-aloud activities followed by debriefs and follow-up questions about social media usage, behaviours and experiences.</p>
+        <h2 class="margin-one-t font-bold">The study:</h2>
+        <p>Considering how young users consistently struggle to find credible information on social media, with many not implementing lateral reading beyond checking statistics (Besharat.M, 2024), The question of what is right and wrong remains. How are they supposed to find their own identity amongst so much falsification?</p>
+        <p>Hence the reason for the study - it focused on youths from 14 to 20 and asked for their experiences and feedback.</p>
         <hr class="back-dark">
-        <h2>What were the results of the study?</h2>
-        <p>The data in the study showed a highly complex relationship between the younger generation and social media, with a stigma around the connections of the two. They were keenly aware of these negative perceptions adults had of them, and it was concluded that this may of had an impact on the study as "participants seemed to enact a distance between themselves and the platforms." (Rachel Besharat Mann, 2025). The participants made a large number of comments about how poor the content quality was in social media, and stated that in fact, they do turn to traditional news outlets. The results revealed that the youth did want to move away from social media, but found that many still struggle to do so.</p>
+        <h2 class="font-bold">What were the results of the study?</h2>
+        <p>The data in the study showed a highly complex relationship between the younger generation and social media, with a stigma around the connections of the two. They were keenly aware of these negative perceptions adults had of them, and it was concluded that this may of had an impact on the study as "participants seemed to enact a distance between themselves and the platforms." (Rachel.M, 2025). Many of them talked about the low quality of social media, and that they did want to move away from social media, but struggle to do so.</p>
         <p>Mack, a participant of the study, stated the following:</p>
         <div class="back-dark margin-five text-light font-bold border-radius" style="padding: 3%">
             <p>"It's like brain rot. I feel like there's just so much like random stuff on the internet that doesn't need to be in my brain that occupies space. [...] And half the time people don't even know what I'm saying."</p>
         </div>
-        <p>Most of the participants seemed to consider social media usage wasteful, even after recognising the potential benefits, but did acknowledge the "need" to be on social media in order to keep in contact with friends and understand societal norms. They knew that social media usage clearly had potential issues in regards to their mental health, but still choose to consume social media. However, this is not the only view of social media that the participants had - there was a lot of pushback on the negative effects, with many stating that it helped them stay connected with others, improved their bond, and share time together outside of education with a greater ease.</p>
+        <p>Most of the participants seemed to consider social media usage wasteful, even after recognising the potential benefits, but did acknowledge the "need" to be on social media in order to keep in contact with friends and understand societal norms. They knew that social media usage clearly had potential issues in regards to their mental health, but still choose to consume social media. This aligns with other studies done where the result was that if social media didn't exist at all, many would be better off, but since it does, there is a "cost" imposed on those who do not use them (Cass.S, 2026).</p>
         <p>When it came to news and political information, several of the participants had mixed opinion - some considered participation in regards to activism on social platforms to be performative, but others considered the benefits of posting about important topics. Many considered the intense language often used caused them to want to avoid such content however, such as Belle here:</p>
         <div class="back-dark margin-five text-light font-bold border-radius" style="padding: 3%">
             <p>"I think it's [social media] definitely … motivating me to speak out against certain issues, but at the same time, I feel like some of the bigger, more global issues, things can get really heated sometimes. And so, I think for me, I just choose to sort of stay away from that."</p>
         </div>
         <p>From the data, it seems that there is still a variety of opinions when it comes to social media, with many youths struggling to navigate through it on a daily basis. This social illiteracy caused by social media is causing unneeded stress of course, but also has had benefits, such as participants noting that they were exposed to many different political and social movements, which helped the youths to refine and challenge their own views.</p>
         <hr class="back-dark">
-        <h2>What is still unknown?</h2>
+        <h2 class="font-bold">What is still unknown?</h2>
         <p>There is so much that is still unknown with regard to social media usage, and the only way to know with greater accuracy is to further examine the relationship between the younger generation and social media. The long-term effects social media will have on the generation are unknown, and concerns have been raised about the issues on mental health, attention, social and sleep habits.</p>
         <hr class="back-dark">
         <div class="box- align-center">
             <iframe class="embedVideo" src="https://www.youtube.com/embed/Czg_9C7gw0o?si=Y9_pDu2fk2LPV0RY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
         <hr class="back-dark">
-        <h2>Concluding thoughts, a brighter future, or disaster on the horizon?</h2>
-        <p>Ultimately, social media usage and harm remains divided. Social media facilitates fast access to information, social access to friends and family and a form of entertainment. There are large concerns around the algorithms in social media, especially with the concept of users being pushed into certain "bubbles" or "echo chambers", which increases confirmation bias (Pariser 2011).</p>
+        <h2 class="font-bold">Concluding thoughts, a brighter future, or disaster on the horizon?</h2>
+        <p>Ultimately, social media usage and harm remains divided. Social media facilitates fast access to information, social access to friends and family and a form of entertainment. There are large concerns around the algorithms in social media, especially with the concept of users being pushed into certain "bubbles" or "echo chambers", which increases confirmation bias (Eli.P 2012).</p>
         <p>Addressing the skills needed and better supporting the younger generation should be a crucial responsibility of the future generation - we need to be the ones to bridge the gap, it isn't their fault. Algorithms that are designed to diminish critical thinking are the problem, and instead of blaming the younger generation, we should be helping them towards a better tomorrow.</p>
+        <hr class="back-dark">
+        <h2 class="align-center">References:</h2>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Mason.W & Katerina.M, (2021, September) "News Consumption Across Social Media in 2021",</p>
+            <a class="font-xs" href="https://www.jstor.org/stable/resrep63516?seq=1">https://www.jstor.org/stable/resrep63516?seq=1</a>
+        </div>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Paul.G, (2026, June), "Trust in news hits a new low, research suggests", BBC News,</p>
+            <a class="font-xs" href="https://www.bbc.co.uk/news/articles/cvgq1py92eko">https://www.bbc.co.uk/news/articles/cvgq1py92eko</a>
+        </div>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Besharat.M, (2024, April), “Can I Trust This Information? Using Adolescent Narratives to Uncover Online Information Seeking Processes.”, Journal of Media Literacy Education,</p>
+            <a class="font-xs" href="https://doi.org/10.23860/JMLE-2024-16-1-1">https://doi.org/10.23860/JMLE-2024-16-1-1</a>
+        </div>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Rachel.M, (2025, December), "Navigating Digital Realities",</p>
+            <a class="font-xs" href="https://doi.org/10.1002/jaal.70028">https://doi.org/10.1002/jaal.70028</a>
+        </div>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Cass.S, (2026, March), "Social media, wasting time, and product traps", World Happiness Report,</p>
+            <a class="font-xs" href="https://doi.org/10.18724/whr-4fk1-g247">https://doi.org/10.18724/whr-4fk1-g247</a>
+        </div>
+        <div class="box-normal sideBorder margin-one">
+            <p class="font-xs margin-zero-b">Eli.P, (2012, April), "The Filter Bubble", Penguin Books,</p>
+            <a class="font-xs" href="https://dl.acm.org/doi/10.5555/2361740">https://dl.acm.org/doi/10.5555/2361740</a>
+        </div>
         <hr class="back-dark">
         <h3>Have an Opinion about this article? Talk about it below!</h3>
         <hr class="back-dark">
@@ -177,14 +203,6 @@ if(isset($_POST['commentSubmit'])){
         <p class="">© Lily Palmer 2026</p>
       </div>
       <div id="sources" class="align-left sources">
-          <a class="textButton" href="https://www.jstor.org/stable/resrep63516?seq=1">Mason Walker & Katerina Eva Matsa, "News Consumption Across Social Media in 2021", September 2021</a>
-          <p></p>
-          <a class="textButton" href="https://dl.acm.org/doi/10.5555/2361740">Eli Pariser, "The Filter Bubble", Penguin Books, April 2012</a>
-          <p></p>
-          <a class="textButton" href="https://www.bbc.co.uk/news/articles/cvgq1py92eko">Paul Glynn, "Trust in news hits a new low, research suggests", BBC News, June 2026</a>
-          <p></p>
-          <a class="textButton" href="https://doi.org/10.1002/jaal.70028">Rachel Besharat Mann, "Navigating Digital Realities", December 2025</a>
-          <p></p>
           <a class="textButton" href="https://api.jquery.com/">jQuery Documentation</a>
           <p></p>
           <a class="textButton padding-five-b" href="https://getbootstrap.com/">Bootstrap Documentation</a>
